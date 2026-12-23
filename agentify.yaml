@@ -1,0 +1,14 @@
+# Agentify starter: Language practice partner (https://agentify.fyi/templates/language-practice-partner)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Language practice partner"
+framework: langgraph
+config:
+  agentSlug: language-practice-partner
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
